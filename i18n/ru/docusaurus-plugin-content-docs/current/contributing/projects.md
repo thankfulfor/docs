@@ -16,7 +16,6 @@ tags:
 - [History Lens](https://github.com/ALabrada/time_machine) — мобильное приложение для поиска исторических фотографий поблизости и сравнения прошлого с настоящим. PastVu используется как один из источников данных. Доступно в [RuStore](https://www.rustore.ru/catalog/app/com.fakegem.historylens).
 - [PastViewer](https://github.com/malicioushair/pastviewer) — приложение с открытым исходным кодом для просмотра исторических фотографий на карте и воссоздания запечатлённых видов. Доступно в [App Store](https://apps.apple.com/rs/app/pastviewer/id6761183383) и [Google Play](https://play.google.com/store/apps/details?id=org.qtproject.PastViewer).
 - [Geometki](https://geometki.com) — народная карта интересных мест России со слоем исторических фотографий PastVu ([исходный код](https://github.com/miksrv/geometki)).
-- [Notimaps](https://notimaps.com) — сервис фильтрации информации на основе геоданных, использующий PastVu как один из источников обновлений на карте ([пример](https://notimaps.com/map/55.750745/37.610398/12.79/661799623d3cd21b409c3e6a/)).
 - [retromap.ru](https://retromap.ru) показывает фотографии PastVu с привязкой к старинным картам.
 - [@PastvuBot](https://t.me/PastvuBot) — Telegram-бот, который отправляет исторические фотографии PastVu для запрашиваемого местоположения ([исходный код](https://github.com/ratmirslv/pastvu-bot)).
 - [Godina](https://rastereo.github.io/godina) — игра «Угадай год по фотографии», использующая PastVu как один из источников изображений ([исходный код](https://github.com/rastereo/godina)).
